@@ -13,13 +13,21 @@ I trained three models on human trafficking cases reported to a hotline. I then 
 | Gradient Boosting | 90.6% | 73.3% | 74.6% |
 | Always guess the more common type | 82.8% | 67.7% | 67.7% |
 
+![Accuracy of the three models on hotline and case management data](accuracy.png)
+
 All three models looked equally good on hotline data, but every one of them was worse on case management. They were wrong for about 60% of women in forced labour.
+
+![Share of wrong predictions by gender and type of exploitation](errors.png)
 
 Removing age raised the overall accuracy, but Logistic Regression then missed all 504 men in sexual exploitation. A better overall score can hide complete failure for a small group.
 
+![Wrong predictions of Logistic Regression with and without age](age.png)
+
+FL is forced labour, SE is sexual exploitation.
+
 ## Files
 
-- `projekt.ipynb`: the full analysis, with charts
+- `Project.ipynb`: the full analysis, with charts
 - `report.pdf`: a written report with references
 - `requirements.txt`: the Python libraries used
 
@@ -31,7 +39,7 @@ The project uses the Global K-anonymized Dataset (version of 15 July 2021) from 
 
 1. Get the dataset from CTDC and save it as `ctdc.xlsx` in the same folder as the notebook.
 2. Install the libraries: `pip install -r requirements.txt`
-3. Open `projekt.ipynb` and run all cells.
+3. Open `Project.ipynb` and run all cells.
 
 ## Limitations
 
